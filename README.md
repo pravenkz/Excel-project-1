@@ -65,6 +65,7 @@ To design a clean and dynamic Excel dashboard that provides management with clea
 
 ### 🖼️ Dashboard Preview
 ![Sales Dashboard](dashboard.png)
+![Sales Report](salesReport.png)
 
 
 [GitHub Profile](https://github.com/pravenkz)  
